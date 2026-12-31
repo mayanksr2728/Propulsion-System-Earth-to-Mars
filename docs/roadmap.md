@@ -41,18 +41,30 @@ These are placeholders to replace with cited values in Phase 0.
 
 ## Timeline
 
-Heavy building starts after the NEET exam period.
+Two major milestones: a working baseline simulator by the end of February 2027, and an end-to-end fault recovery prototype by the end of May 2027.
 
 | Phase | When | Deliverable | Gate to Pass |
 | :--- | :--- | :--- | :--- |
-| 0. Freeze scope | Jan 2027 | Assumption sheet with sources | Every parameter has a source or is labelled assumed |
-| 1. Literature and basics | Feb-Apr 2027, light load | Evidence table | Key papers read in full |
-| 2. Baseline trajectory | May-Jul 2027 | Earth-Mars simulator | Published case reproduced |
-| 3. Faults and detection | Jul-Aug 2027 | Fault injector and detector | False alarm and miss rates measured |
-| 4. Replanning | Sep-Oct 2027 | Mode-selecting planner | Recovers at least one fault a fixed plan cannot |
-| 5. Safety shield | Nov 2027 | Rule monitor and fallback | Passes violation and over-blocking tests |
-| 6. Experiments | Dec 2027-Jan 2028 | Frozen results | All runs repeatable from seeds |
-| 7. Writing | Feb-Mar 2028 | Paper draft and code | Claims traced to results |
+| 0. Freeze scope | Early Jan 2027 | Assumption sheet with sources | Every parameter has a source or is labelled assumed |
+| 1. Literature and basics | Jan 2027, then ongoing | Evidence table | Key papers read in full |
+| 2. Baseline trajectory | Jan-Feb 2027 | Milestone 1 (end Feb): Earth-Mars simulator | Published case reproduced |
+| 3. Faults and detection | Mar 2027 | Fault injector and detector | False alarm and miss rates measured |
+| 4. Replanning | Apr 2027 | Mode-selecting planner | Recovers at least one fault a fixed plan cannot |
+| 5. Safety shield | May 2027 | Milestone 2 (end May): end-to-end prototype with shield | Passes violation and over-blocking tests |
+| 6. Experiments | Jun-Jul 2027 | Frozen results | All runs repeatable from seeds |
+| 7. Writing | Aug-Sep 2027 | Paper draft and code | Claims traced to results |
+
+## Presentations
+
+| Aspect | February 2027 | May 2027 |
+| :--- | :--- | :--- |
+| Message | The problem is real and our baseline works | The system recovers from injected faults |
+| Show | Gap, research question, system design, key papers, assumptions | Fault detection, mode switching, shield behaviour |
+| Demo | Simulated Earth-Mars trajectory | Same fault with fixed plan and with replanning |
+| Evidence | Baseline compared with the published case | Early comparison runs, labelled preliminary |
+| State openly | No fault handling yet | Full experiments are still to come |
+
+Freeze each demo one week before presenting, and keep a recorded run as backup.
 
 ## Phase Details
 
